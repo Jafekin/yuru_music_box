@@ -1,0 +1,11 @@
+{
+  "additionalFiles": "..\\..",
+  "builtInToolsFolders": "",
+  "compiler.optimization_flags": "",
+  "customBuildProperties": "",
+  "fqbn": "SPRESENSE:spresense:spresense:Core=Main,Memory=768,Debug=Disabled,UploadSpeed=115200",
+  "hardwareFolders": "C:\\Users\\陈佳辉\\AppData\\Local\\Arduino15\\packages",
+  "otherLibrariesFolders": "C:\\Users\\陈佳辉\\Documents\\Arduino\\libraries",
+  "runtime.ide.version": "10607",
+  "sketchLocation": "C:\\Users\\陈佳辉\\Desktop\\Sony\\Sony_Car\\Motor"
+}
