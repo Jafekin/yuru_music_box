@@ -1,7 +1,0 @@
-{
-    "files.associations": {
-        "*.h": "c",
-        "initializer_list": "cpp",
-        "*.tpp": "c"
-    }
-}

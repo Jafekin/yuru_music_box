@@ -1,0 +1,15 @@
+# Build & Python
+build/
+__pycache__/
+*.py[cod]
+*.o
+*.elf
+*.bin
+*.hex
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,8 +1,0 @@
-{
-    "configuration": "Core=Main,Memory=768,Debug=Disabled,UploadSpeed=115200",
-    "board": "SPRESENSE:spresense:spresense",
-    "programmer": "sfutools",
-    "sketch": "Motor\\Motor.ino",
-    "output": ".\\build",
-    "port": "COM13"
-}
